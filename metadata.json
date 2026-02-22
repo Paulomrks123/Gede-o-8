@@ -1,0 +1,9 @@
+{
+  "name": "Remix: 8.1",
+  "description": "Um assistente de voz e visão em tempo real que te guia passo a passo em qualquer interface digital.",
+  "requestFramePermissions": [
+    "microphone",
+    "display-capture",
+    "camera"
+  ]
+}
